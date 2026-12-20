@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<title>Haunty</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!-- Die App spricht nur mit api.github.com, alles andere verbietet diese Zeile dem Browser. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://api.github.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<!-- Kein status-bar-style „black-translucent“: Neu hinzugefügte Apps enden damit seit iOS 26.1 rund 60 pt über dem unteren Rand (bugs.webkit.org 313800). -->
+<meta name="apple-mobile-web-app-title" content="Haunty">
+<meta name="theme-color" content="#130b22" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#2b1a4a" media="(prefers-color-scheme: light)">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="symbol-180.png"><link rel="icon" href="symbol-180.png">
+<link rel="stylesheet" href="app.css">
+</head><body>
+<main class="phone" id="phone">
+  <header class="top" id="top"></header>
+  <div class="scroll" id="view"></div>
+  <nav class="tabs" id="tabs" aria-label="Bereiche"></nav>
+  <div id="over"></div>
+</main>
+<script src="lib/marked.js"></script><script src="lib/purify.js"></script>
+<script src="bilder.js"></script><script src="krypto.js"></script><script src="logik.js"></script><script src="app.js"></script>
+</body></html>
